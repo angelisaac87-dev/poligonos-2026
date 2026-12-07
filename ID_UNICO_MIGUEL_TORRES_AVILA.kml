@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document id="root_doc">
+    <Schema id="ID_UNICO_MIGUEL_TORRES_AVILA.schema">
+      <SimpleField name="FOLIO_2025" type="string"/>
+      <SimpleField name="NOMBRE_C_1" type="string"/>
+      <SimpleField name="NUM_TERREN" type="string"/>
+      <SimpleField name="TELEFONO_F" type="string"/>
+      <SimpleField name="TELEFONO_M" type="string"/>
+      <SimpleField name="TELEFONO_2" type="string"/>
+      <SimpleField name="PARAJE_12" type="string"/>
+      <SimpleField name="POBLADO_12" type="string"/>
+      <SimpleField name="TIPO_DE__1" type="string"/>
+      <SimpleField name="CULTIVO__2" type="string"/>
+      <SimpleField name="ESPECIE__2" type="string"/>
+      <SimpleField name="NO__DE_C_1" type="string"/>
+      <SimpleField name="OTROS_CU_2" type="string"/>
+      <SimpleField name="COMPONEN_2" type="string"/>
+      <SimpleField name="CAC_2025_V" type="string"/>
+      <SimpleField name="TFC25" type="string"/>
+      <SimpleField name="POBLADO__1" type="string"/>
+      <SimpleField name="TP_25" type="string"/>
+      <SimpleField name="TS_25" type="string"/>
+      <SimpleField name="BINOMIO_25" type="string"/>
+      <SimpleField name="GENERO" type="string"/>
+      <SimpleField name="EDAD" type="float"/>
+      <SimpleField name="VERIFI" type="float"/>
+      <SimpleField name="INSUMO" type="float"/>
+      <SimpleField name="ID_UNICO" type="string"/>
+    </Schema>
+    <Document id="ID_UNICO_MIGUEL_TORRES_AVILA">
+      <name>ID_UNICO_MIGUEL_TORRES_AVILA</name>
+      <Placemark id="ID_UNICO_MIGUEL_TORRES_AVILA.1">
+        <ExtendedData>
+          <SchemaData schemaUrl="#ID_UNICO_MIGUEL_TORRES_AVILA.schema">
+            <SimpleData name="FOLIO_2025">CIIC/04/COMP/03/1173/2025</SimpleData>
+            <SimpleData name="NOMBRE_C_1">MIGUEL TORRES AVILA</SimpleData>
+            <SimpleData name="NUM_TERREN">1</SimpleData>
+            <SimpleData name="TELEFONO_F">5575762813</SimpleData>
+            <SimpleData name="TELEFONO_M">5537124526</SimpleData>
+            <SimpleData name="TELEFONO_2">5511433467</SimpleData>
+            <SimpleData name="PARAJE_12">PANCANAHUAZCO</SimpleData>
+            <SimpleData name="POBLADO_12">SAN FRANCISCO TLALNEPANTLA</SimpleData>
+            <SimpleData name="TIPO_DE__1">PECUARIO</SimpleData>
+            <SimpleData name="CULTIVO__2">N/A</SimpleData>
+            <SimpleData name="ESPECIE__2">OVINOS</SimpleData>
+            <SimpleData name="NO__DE_C_1">49</SimpleData>
+            <SimpleData name="OTROS_CU_2">N/A</SimpleData>
+            <SimpleData name="COMPONEN_2">BIENESTAR PARA EL CAMPO</SimpleData>
+            <SimpleData name="CAC_2025_V">SEMBRANDO VIDA LA PREMIER</SimpleData>
+            <SimpleData name="TFC25">FABEL RENATA RUIZ ARG?ELLO</SimpleData>
+            <SimpleData name="POBLADO__1">SAN FRANCISCO TLALNEPANTLA</SimpleData>
+            <SimpleData name="TP_25">ANGEL ISAAC MARTINEZ FRANCO</SimpleData>
+            <SimpleData name="TS_25">SAUL BRIAN ACEVEDO GARCIA</SimpleData>
+            <SimpleData name="BINOMIO_25">ANGEL ISAAC MARTINEZ FRANCO / SAUL BRIAN ACEVEDO GARCIA</SimpleData>
+            <SimpleData name="GENERO">MASCULINO</SimpleData>
+            <SimpleData name="EDAD">53</SimpleData>
+            <SimpleData name="ID_UNICO">MIGUEL_TORRES_AVILA</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -99.1274967280564,19.1989141085272,0
+                -99.1275061640143,19.1988146897607,0
+                -99.1275442141275,19.1988146633016,0
+                -99.1275252656584,19.198914088685,0
+                -99.1274967280564,19.1989141085272,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Document>
+  </Document>
+</kml>
